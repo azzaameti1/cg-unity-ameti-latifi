@@ -76,3 +76,6 @@ crashlytics-build.properties
 *.blend1
 /.vscode
 *.slnx
+Assets/_Recovery.meta
+Assets/_Recovery/0.unity
+Assets/_Recovery/0.unity.meta
