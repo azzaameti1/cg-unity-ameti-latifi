@@ -41,10 +41,11 @@ public class CloudLayer : MonoBehaviour
             {
                 float azimuth = (x / (float)width) * 2f * Mathf.PI;
 
-                // Sample noise at a point on a sphere, so the left and right edges match
+                // Sample noise at a point on a sphere, so the left and right edges match.
+                // y is multiplied by 2 so the clouds do not look stretched.
                 Vector3 p = new Vector3(
                     Mathf.Sin(polar) * Mathf.Cos(azimuth),
-                    Mathf.Cos(polar),
+                    Mathf.Cos(polar) * 2f,
                     Mathf.Sin(polar) * Mathf.Sin(azimuth)) * noiseScale;
 
                 float alpha = Mathf.InverseLerp(0.45f, 0.65f, FractalNoise(p));
