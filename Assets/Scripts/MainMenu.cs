@@ -96,9 +96,9 @@ public class MainMenu : MonoBehaviour
         return Screen.width / Scale() / 2f;
     }
 
-    private static Rect PlayButton()    { return new Rect(CenterX() - 120, 420, 240, 46); }
+    private static Rect PlayButton() { return new Rect(CenterX() - 120, 420, 240, 46); }
     private static Rect RestartButton() { return new Rect(CenterX() - 120, 478, 240, 46); }
-    private static Rect QuitButton()    { return new Rect(CenterX() - 120, 536, 240, 46); }
+    private static Rect QuitButton() { return new Rect(CenterX() - 120, 536, 240, 46); }
 
     private void OnGUI()
     {
@@ -115,7 +115,7 @@ public class MainMenu : MonoBehaviour
         GUI.Box(new Rect(x, 110, 520, 500), "");   // drawn twice to look darker
         GUI.Label(new Rect(x, 135, 520, 50), "Solar System Explorer", title);
         GUI.Label(new Rect(x, 205, 520, 200),
-            "Controls\n\nLeft click: information about an object\nC: perspective / orthographic\nSpace: skip the intro flight\nM or Esc: open this menu", text);
+            "Controls\n\nLeft click: information about an object\nC: perspective / orthographic\nSpace: skip the intro flight\nWASD / arrows: walk (hold Shift to run)\nM or Esc: open this menu", text);
 
         GUI.Box(PlayButton(), hasStarted ? "Resume" : "Start", button);
         GUI.Box(RestartButton(), "Restart", button);
